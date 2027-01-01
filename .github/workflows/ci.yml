@@ -28,7 +28,7 @@ jobs:
       - name: Format (gofmt -s)
         run: task fmt:check
       - name: Lint (golangci-lint incl. gosec)
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with: { version: "${{ env.GOLANGCI_LINT_VERSION }}" }
       - name: Line and file length
         run: task size
